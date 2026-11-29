@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiche produit - JE Accessoires</title>
+    <link rel="icon" type="image/png" href="images/logo1.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>JE Accessoires</h1>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="produits.html">Produits</a>
+            <a href="panier.html">Panier</a>
+            <a href="commande.html">Commande</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Fiche détaillée du produit</h2>
+
+        <section class="fiche-produit">
+
+            <div>
+                <img id="image-produit" src="images/produit1.jpg"
+                     alt="produit">
+            </div>
+
+            <div>
+                <h2 id="nom-produit">Foulard élégant</h2>
+
+                <p id="description-produit">
+                    Découvrez notre magnifique foulard élégant.
+                    Il apporte une touche de raffinement
+                    et de modernité à votre tenue.
+                </p>
+
+                <h3 id="prix-produit">Prix : 25 DT</h3>
+
+                <h3>Caractéristiques</h3>
+
+                <ul id="caracteristiques"></ul>
+
+                <label for="quantite">Quantité :</label>
+
+                <input type="number"
+                       id="quantite"
+                       value="1"
+                       min="1">
+
+                <br><br>
+
+                <button id="ajouter-panier">
+                    Ajouter au panier
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 JE Accessoires</p>
+    </footer>
+
+</body>
+</html>

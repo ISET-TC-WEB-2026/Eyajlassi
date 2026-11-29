@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passer une commande - JE Accessoires</title>
+    <link rel="icon" type="image/png" href="images/logo1.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>JE Accessoires</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="produits.html">Produits</a>
+            <a href="panier.html">Panier</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Informations de livraison</h2>
+
+        <form id="form-commande">
+
+            <label for="nom">Nom :</label>
+            <input
+                type="text"
+                id="nom"
+                placeholder="Votre nom"
+                pattern="[A-Za-zÀ-ÿ' -]+"
+                title="Le nom doit contenir uniquement des lettres."
+                required>
+            <small id="erreur-nom"></small>
+
+            <label for="prenom">Prénom :</label>
+            <input
+                type="text"
+                id="prenom"
+                placeholder="Votre prénom"
+                pattern="[A-Za-zÀ-ÿ' -]+"
+                title="Le prénom doit contenir uniquement des lettres."
+                required>
+            <small id="erreur-prenom"></small>
+
+            <label for="telephone">Téléphone :</label>
+            <input
+                type="tel"
+                id="telephone"
+                placeholder="Exemple : 20123456"
+                pattern="[0-9]{8}"
+                maxlength="8"
+                minlength="8"
+                title="Le numéro doit contenir exactement 8 chiffres."
+                required>
+
+            <label for="email">Adresse e-mail :</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="exemple@gmail.com"
+                required>
+
+            <label for="gouvernorat">Gouvernorat :</label>
+            <select id="gouvernorat" required>
+                <option value="">Choisir un gouvernorat</option>
+                <option value="Tunis">Tunis</option>
+                <option value="Ariana">Ariana</option>
+                <option value="Ben Arous">Ben Arous</option>
+                <option value="Manouba">Manouba</option>
+                <option value="Nabeul">Nabeul</option>
+                <option value="Zaghouan">Zaghouan</option>
+                <option value="Bizerte">Bizerte</option>
+                <option value="Béja">Béja</option>
+                <option value="Jendouba">Jendouba</option>
+                <option value="Kef">Le Kef</option>
+                <option value="Siliana">Siliana</option>
+                <option value="Sousse">Sousse</option>
+                <option value="Monastir">Monastir</option>
+                <option value="Mahdia">Mahdia</option>
+                <option value="Sfax">Sfax</option>
+                <option value="Kairouan">Kairouan</option>
+                <option value="Kasserine">Kasserine</option>
+                <option value="Sidi Bouzid">Sidi Bouzid</option>
+                <option value="Gabès">Gabès</option>
+                <option value="Médenine">Médenine</option>
+                <option value="Tataouine">Tataouine</option>
+                <option value="Gafsa">Gafsa</option>
+                <option value="Tozeur">Tozeur</option>
+                <option value="Kébili">Kébili</option>
+            </select>
+
+            <label for="ville">Ville :</label>
+            <input
+                type="text"
+                id="ville"
+                placeholder="Votre ville"
+                required>
+
+            <label for="adresse">Adresse :</label>
+            <textarea
+                id="adresse"
+                placeholder="Votre adresse complète"
+                required></textarea>
+
+            <button type="submit">Confirmer la commande</button>
+
+            <p id="message-commande"></p>
+
+
+        </form>
+
+        <div id="message-commande"></div>
+    </main>
+
+</body>
+</html>
